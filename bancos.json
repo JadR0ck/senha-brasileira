@@ -1,8 +1,20 @@
 {
-  "gerado_em": "2026-12-18T15:27:22+00:00",
+  "gerado_em": "2026-12-19T14:45:54+00:00",
   "fonte": "RSS cultura pop BR (Globo/G1)",
   "manchetes_lidas": 400,
   "refs": [
+    "anitta",
+    "genevievebujold",
+    "mildias",
+    "joaogomes",
+    "chicocesar",
+    "caetanoveloso",
+    "gilbertogil",
+    "naochore",
+    "brasil",
+    "salvador",
+    "jordanfirstman",
+    "clubkid",
     "alabamashakes",
     "justice",
     "carolinepolachek",
@@ -23,7 +35,6 @@
     "paulinholima",
     "leonardo",
     "leandro",
-    "salvador",
     "marinaruybarbosa",
     "andrejanones",
     "flamengo",
@@ -39,9 +50,7 @@
     "seltonmello",
     "buenosaires",
     "livinho",
-    "anitta",
     "carlinhosbrown",
-    "brasil",
     "empresario",
     "simonemendes",
     "celinedion",
@@ -53,16 +62,7 @@
     "responsabilidade",
     "timotheechalamet",
     "zendaya",
-    "fantastico",
-    "vingadores",
-    "doutordestino",
-    "juliamestre",
-    "studio",
-    "adolphoveloso",
-    "rainha",
-    "feitopipa",
-    "towncard",
-    "vendas"
+    "fantastico"
   ],
   "verbs": [
     "fiqueiESPERANDO",
@@ -280,9 +280,10 @@
     "venciOMEUMEDO"
   ],
   "nums": [
+    "84",
+    "2026",
     "2027",
     "10",
-    "2026",
     "1980",
     "20",
     "50",
@@ -294,8 +295,7 @@
     "27",
     "62",
     "100",
-    "81",
-    "2028"
+    "81"
   ],
   "specials": [
     "!",
