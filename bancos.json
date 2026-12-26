@@ -1,8 +1,13 @@
 {
-  "gerado_em": "2026-12-25T16:02:52+00:00",
+  "gerado_em": "2026-12-26T15:22:57+00:00",
   "fonte": "RSS cultura pop BR (Globo/G1)",
   "manchetes_lidas": 400,
   "refs": [
+    "whisky",
+    "avenidabrasil",
+    "carminha",
+    "mariarita",
+    "consumo",
     "nostalgia",
     "geracao",
     "sabrinasato",
@@ -57,12 +62,7 @@
     "lancehenriksen",
     "exterminador",
     "futuro",
-    "aliens",
-    "sequencia",
-    "frankievalli",
-    "fourseasons",
-    "angels",
-    "rebirth"
+    "aliens"
   ],
   "verbs": [
     "fiqueiESPERANDO",
@@ -280,13 +280,14 @@
     "venciOMEUMEDO"
   ],
   "nums": [
+    "10",
+    "46",
     "14",
     "27",
     "17",
     "2026",
     "96",
     "2010",
-    "10",
     "86",
     "92",
     "25",
@@ -294,8 +295,7 @@
     "84",
     "2027",
     "1980",
-    "20",
-    "50"
+    "20"
   ],
   "specials": [
     "!",
