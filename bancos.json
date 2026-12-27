@@ -1,8 +1,20 @@
 {
-  "gerado_em": "2026-12-26T15:22:57+00:00",
+  "gerado_em": "2026-12-27T15:45:41+00:00",
   "fonte": "RSS cultura pop BR (Globo/G1)",
   "manchetes_lidas": 400,
   "refs": [
+    "blackalien",
+    "barbanegra",
+    "paralamas",
+    "sucesso",
+    "argentina",
+    "charlygarcia",
+    "brasil",
+    "aconteceu",
+    "walmirlima",
+    "zecapagodinho",
+    "salvador",
+    "bibliotecanacional",
     "whisky",
     "avenidabrasil",
     "carminha",
@@ -16,7 +28,6 @@
     "jorgeben",
     "luizgonzaga",
     "ritalee",
-    "brasil",
     "turquia",
     "cirandeiro",
     "harrypotter",
@@ -51,18 +62,7 @@
     "berghain",
     "alemanha",
     "amigas",
-    "chicobuarque",
-    "marioprata",
-    "sergiodias",
-    "mutantes",
-    "robertocarlos",
-    "nickfrost",
-    "hagrid",
-    "anelisassumpcao",
-    "lancehenriksen",
-    "exterminador",
-    "futuro",
-    "aliens"
+    "chicobuarque"
   ],
   "verbs": [
     "fiqueiESPERANDO",
@@ -280,12 +280,14 @@
     "venciOMEUMEDO"
   ],
   "nums": [
+    "2027",
+    "2026",
+    "2025",
     "10",
     "46",
     "14",
     "27",
     "17",
-    "2026",
     "96",
     "2010",
     "86",
@@ -293,9 +295,7 @@
     "25",
     "26",
     "84",
-    "2027",
-    "1980",
-    "20"
+    "1980"
   ],
   "specials": [
     "!",
