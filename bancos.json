@@ -1,8 +1,16 @@
 {
-  "gerado_em": "2026-12-30T19:11:28+00:00",
+  "gerado_em": "2026-12-31T16:50:13+00:00",
   "fonte": "RSS cultura pop BR (Globo/G1)",
   "manchetes_lidas": 400,
   "refs": [
+    "brasil",
+    "rapperfuture",
+    "reveillon",
+    "viihtube",
+    "julianofloss",
+    "pedroosmar",
+    "paraiba",
+    "residentevil",
     "roberta",
     "tecladista",
     "chuckberry",
@@ -21,7 +29,6 @@
     "valetudo",
     "falecida",
     "cassiaeller",
-    "brasil",
     "zecaveloso",
     "chicobuarque",
     "cristovaobastos",
@@ -55,14 +62,7 @@
     "consumo",
     "nostalgia",
     "geracao",
-    "sabrinasato",
-    "natalino",
-    "pedrofrossard",
-    "jorgeben",
-    "luizgonzaga",
-    "ritalee",
-    "turquia",
-    "cirandeiro"
+    "sabrinasato"
   ],
   "verbs": [
     "fiqueiESPERANDO",
@@ -280,11 +280,12 @@
     "venciOMEUMEDO"
   ],
   "nums": [
+    "2026",
+    "72",
     "2027",
     "50",
     "25",
     "10",
-    "2026",
     "82",
     "2025",
     "46",
@@ -294,8 +295,7 @@
     "96",
     "2010",
     "86",
-    "92",
-    "26"
+    "92"
   ],
   "specials": [
     "!",
