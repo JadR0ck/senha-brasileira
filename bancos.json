@@ -1,9 +1,18 @@
 {
-  "gerado_em": "2026-12-31T16:50:13+00:00",
+  "gerado_em": "2027-01-01T16:57:45+00:00",
   "fonte": "RSS cultura pop BR (Globo/G1)",
   "manchetes_lidas": 400,
   "refs": [
+    "festival",
     "brasil",
+    "tomjobim",
+    "jamescameron",
+    "justica",
+    "avatar",
+    "morrepeterwalker",
+    "marlboro",
+    "marielysantos",
+    "gemeaslacracao",
     "rapperfuture",
     "reveillon",
     "viihtube",
@@ -53,16 +62,7 @@
     "charlygarcia",
     "aconteceu",
     "walmirlima",
-    "zecapagodinho",
-    "salvador",
-    "whisky",
-    "avenidabrasil",
-    "carminha",
-    "mariarita",
-    "consumo",
-    "nostalgia",
-    "geracao",
-    "sabrinasato"
+    "zecapagodinho"
   ],
   "verbs": [
     "fiqueiESPERANDO",
@@ -280,10 +280,11 @@
     "venciOMEUMEDO"
   ],
   "nums": [
+    "50",
+    "2027",
+    "99",
     "2026",
     "72",
-    "2027",
-    "50",
     "25",
     "10",
     "82",
@@ -294,8 +295,7 @@
     "17",
     "96",
     "2010",
-    "86",
-    "92"
+    "86"
   ],
   "specials": [
     "!",
